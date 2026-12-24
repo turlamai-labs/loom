@@ -6,7 +6,7 @@
 
 [English](README.md) · 简体中文
 
-[![CI](https://github.com/turlamai/loom/actions/workflows/ci.yml/badge.svg)](https://github.com/turlamai/loom/actions/workflows/ci.yml)
+[![CI](https://github.com/turlamai-labs/loom/actions/workflows/ci.yml/badge.svg)](https://github.com/turlamai-labs/loom/actions/workflows/ci.yml)
 
 Loom 当前为开发预览版，尚未达到生产发布标准。框架结合显式 HTTP 路由、服务端渲染组件、类型化数据契约与可选实时交互，不强制引入前端构建流程。
 
@@ -15,7 +15,7 @@ Loom 当前为开发预览版，尚未达到生产发布标准。框架结合显
 安装 Racket 后，安装已经通过验收的 v0.0.1 预览版：
 
 ```sh
-raco pkg install --auto --name loom-dev https://github.com/turlamai/loom.git#v0.0.1
+raco pkg install --auto --name loom-dev https://github.com/turlamai-labs/loom.git#v0.0.1
 raco loom new my-app --fullstack
 cd my-app
 raco loom migrate

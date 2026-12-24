@@ -6,7 +6,7 @@ A Racket-first full-stack web framework.
 
 English · [简体中文](README.zh-CN.md)
 
-[![CI](https://github.com/turlamai/loom/actions/workflows/ci.yml/badge.svg)](https://github.com/turlamai/loom/actions/workflows/ci.yml)
+[![CI](https://github.com/turlamai-labs/loom/actions/workflows/ci.yml/badge.svg)](https://github.com/turlamai-labs/loom/actions/workflows/ci.yml)
 
 Loom is a development preview, not a production-ready release. It combines explicit HTTP routes, server-rendered components, typed data contracts and optional live interactions without requiring a frontend build pipeline.
 
@@ -15,7 +15,7 @@ Loom is a development preview, not a production-ready release. It combines expli
 Install the tested v0.0.1 preview with Racket installed:
 
 ```sh
-raco pkg install --auto --name loom-dev https://github.com/turlamai/loom.git#v0.0.1
+raco pkg install --auto --name loom-dev https://github.com/turlamai-labs/loom.git#v0.0.1
 raco loom new my-app --fullstack
 cd my-app
 raco loom migrate

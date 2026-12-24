@@ -21,4 +21,4 @@ Existing `serve` and legacy migration APIs remain available. Runtime is opt-in a
 
 ## 0.0.1 — development preview
 
-Initial tagged preview: explicit routing, HTML, data models and migrations, security helpers, OpenAPI, live HTTP/WebSocket components and project tooling. See [the original release](https://github.com/turlamai/loom/releases/tag/v0.0.1).
+Initial tagged preview: explicit routing, HTML, data models and migrations, security helpers, OpenAPI, live HTTP/WebSocket components and project tooling. See [the original release](https://github.com/turlamai-labs/loom/releases/tag/v0.0.1).

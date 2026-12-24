@@ -76,4 +76,4 @@ An optional live drain coordinates WebSocket admission and restart closure. Pass
 Use TLS, external request limits, secure cookies, credential verification, login rate limits and resource authorization. Session state and live registries are in memory; multi-process coordination is not provided. Cross-platform deployment and load testing remain release gates.
 
 @section{Further reading}
-See the @hyperlink["https://github.com/turlamai/loom/tree/main/docs"]{module guides} and @hyperlink["https://github.com/turlamai/loom/tree/main/examples"]{examples} for detailed usage and limitations.
+See the @hyperlink["https://github.com/turlamai-labs/loom/tree/main/docs"]{module guides} and @hyperlink["https://github.com/turlamai-labs/loom/tree/main/examples"]{examples} for detailed usage and limitations.
