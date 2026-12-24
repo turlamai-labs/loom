@@ -33,7 +33,7 @@ jobs:
             echo "Invalid preview tag"
             exit 1
           fi
-          raco pkg install --auto --name loom-dev "https://github.com/turlamai/loom.git#$LOOM_TAG"
+          raco pkg install --auto --name loom-dev "https://github.com/turlamai-labs/loom.git#$LOOM_TAG"
           test "$(raco loom --version)" = "${LOOM_TAG#v}"
       - run: raco loom new preview-smoke --fullstack
       - run: raco loom migrate
