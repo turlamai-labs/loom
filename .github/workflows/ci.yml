@@ -55,8 +55,8 @@ jobs:
       - run: bash examples/private-tasks/smoke.sh
       - run: node --test loom-test/live-browser.test.mjs loom-test/live-notify.test.mjs loom-test/live-socket.test.mjs
       - run: bash examples/live-counter/smoke.sh
-      - run: npm install --prefix tests --no-audit --no-fund
-      - run: cd tests && npx playwright install --with-deps chromium && npx playwright test --config playwright.config.mjs
+      - run: npm install --prefix loom-test --no-audit --no-fund
+      - run: cd loom-test && npx playwright install --with-deps chromium && npx playwright test --config playwright.config.mjs
 
   portable:
     name: Portable core (${{ matrix.os }})
