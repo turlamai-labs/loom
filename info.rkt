@@ -5,3 +5,5 @@
 (define pkg-desc "Racket-first full-stack web framework (development prototype)")
 (define version "0.0.2")
 (define license 'MIT)
+;; The manual collection is not a test suite; `raco test -p loom` must skip it.
+(define test-omit-paths '("loom-doc"))

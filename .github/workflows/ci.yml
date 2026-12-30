@@ -38,22 +38,22 @@ jobs:
       - run: raco test loom/main.rkt loom/html.rkt loom/http.rkt loom/forms.rkt loom/security.rkt loom/cookies.rkt loom/session.rkt loom/csrf.rkt loom/session-http.rkt loom/csrf-middleware.rkt loom/db.rkt loom/migrate.rkt loom/model.rkt loom/repository.rkt loom/live.rkt loom/live-registry.rkt loom/live-http.rkt loom/live-bus.rkt loom/live-notify.rkt loom/auth.rkt loom/auth-lifecycle.rkt loom/login-limit.rkt loom/openapi.rkt loom/db-pool.rkt loom/password.rkt loom/live-channel.rkt loom/live-websocket.rkt
       - run: raco test loom/watch.rkt loom/acceptance.rkt loom/metrics.rkt loom/health.rkt
       - run: raco test loom/event-sink.rkt loom/observe.rkt loom/lifecycle.rkt loom/resources.rkt loom/listener.rkt loom/live-drain.rkt loom/runtime.rkt
-      - run: raco test tests/runtime-concurrency.rkt
-      - run: raco test tests/postgres-integration.rkt
-      - run: raco scribble --htmls --dest /tmp/loom-manual loom/scribblings/loom.scrbl
+      - run: raco test loom-test/runtime-concurrency.rkt
+      - run: raco test loom-test/postgres-integration.rkt
+      - run: raco scribble --htmls --dest /tmp/loom-manual loom-doc/scribblings/loom.scrbl
       - run: raco make examples/hello.rkt
       - run: raco loom doctor
       - run: raco loom new /tmp/loom-smoke
       - run: cd /tmp/loom-smoke && raco loom inspect --json && raco loom test
-      - run: bash tests/cli-migrate.sh
-      - run: bash tests/cli-verify.sh
-      - run: bash tests/fullstack-scaffold.sh
-      - run: racket tests/release-version.rkt
-      - run: racket tests/portable-cli.rkt
+      - run: bash loom-test/cli-migrate.sh
+      - run: bash loom-test/cli-verify.sh
+      - run: bash loom-test/fullstack-scaffold.sh
+      - run: racket loom-test/release-version.rkt
+      - run: racket loom-test/portable-cli.rkt
       - run: bash examples/taskboard/smoke.sh
       - run: bash examples/auth-demo/smoke.sh
       - run: bash examples/private-tasks/smoke.sh
-      - run: node --test tests/live-browser.test.mjs tests/live-notify.test.mjs tests/live-socket.test.mjs
+      - run: node --test loom-test/live-browser.test.mjs loom-test/live-notify.test.mjs loom-test/live-socket.test.mjs
       - run: bash examples/live-counter/smoke.sh
       - run: npm install --prefix tests --no-audit --no-fund
       - run: cd tests && npx playwright install --with-deps chromium && npx playwright test --config playwright.config.mjs
@@ -75,6 +75,6 @@ jobs:
       - run: raco test loom/main.rkt loom/html.rkt loom/http.rkt loom/forms.rkt loom/security.rkt loom/cookies.rkt loom/session.rkt loom/csrf.rkt loom/session-http.rkt loom/csrf-middleware.rkt loom/db.rkt loom/migrate.rkt loom/model.rkt loom/repository.rkt loom/live.rkt loom/live-registry.rkt loom/live-http.rkt loom/live-bus.rkt loom/live-notify.rkt loom/auth.rkt loom/auth-lifecycle.rkt loom/login-limit.rkt loom/openapi.rkt loom/db-pool.rkt loom/live-channel.rkt loom/live-websocket.rkt
       - run: raco test loom/watch.rkt loom/acceptance.rkt loom/metrics.rkt loom/health.rkt
       - run: raco test loom/event-sink.rkt loom/observe.rkt loom/lifecycle.rkt loom/resources.rkt loom/listener.rkt loom/live-drain.rkt loom/runtime.rkt
-      - run: raco test tests/runtime-concurrency.rkt
-      - run: racket tests/portable-cli.rkt
-      - run: raco scribble --htmls --dest manual-build loom/scribblings/loom.scrbl
+      - run: raco test loom-test/runtime-concurrency.rkt
+      - run: racket loom-test/portable-cli.rkt
+      - run: raco scribble --htmls --dest manual-build loom-doc/scribblings/loom.scrbl

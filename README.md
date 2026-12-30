@@ -41,7 +41,7 @@ For framework development, use `raco pkg install --auto --name loom-dev --link /
 
 ## Documentation
 
-- [Scribble manual](loom/scribblings/loom.scrbl) — installed with the package; use `raco docs loom`.
+- [Scribble manual](loom-doc/scribblings/loom.scrbl) — installed with the package; use `raco docs loom`.
 - [Module guides](docs/)
 - [Managed runtime (main)](docs/production-runtime.md)
 - [Changelog](CHANGELOG.md)

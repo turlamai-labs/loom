@@ -41,7 +41,7 @@ raco loom dev --watch
 
 ## 文档
 
-- [Scribble 官方手册](loom/scribblings/loom.scrbl)：随包安装，通过 `raco docs loom` 查看。
+- [Scribble 官方手册](loom-doc/scribblings/loom.scrbl)：随包安装，通过 `raco docs loom` 查看。
 - [模块指南](docs/)
 - [托管运行时（main）](docs/production-runtime.md)
 - [版本变更记录](CHANGELOG.md)

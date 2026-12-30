@@ -2,7 +2,7 @@
 
 The Chromium regression `repeated real socket traffic and reconnect preserve component state` runs six rounds by default. Each round opens four real sockets bound to the same component, applies eight sequential versioned mutations across the sockets, reads a snapshot from each socket, and closes all four connections. It checks exact counts and state versions. Existing origin/session isolation and shutdown tests remain unchanged.
 
-Run from `tests/` after installing the package, Node dependencies and Chromium:
+Run from `loom-test/` after installing the package, Node dependencies and Chromium:
 
 ```sh
 LOOM_WS_SOAK_ROUNDS=1000 npx playwright test --config playwright.config.mjs --grep 'repeated real socket traffic'
