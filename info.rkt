@@ -1,4 +1,6 @@
 #lang info
+
+(define name "loom")
 (define collection 'multi)
 (define deps '("base" "web-server-lib" "net-lib" "db-lib" "crypto-lib" "rfc6455"))
 (define build-deps '("rackunit-lib" "scribble-lib" "racket-doc"))
